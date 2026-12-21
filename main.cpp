@@ -1,0 +1,8 @@
+#include <print>
+#include <cmath>
+
+auto main() -> int {
+    std::print("Hello, World!\n");
+
+    return 0;
+}

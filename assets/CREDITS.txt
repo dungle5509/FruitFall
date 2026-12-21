@@ -1,0 +1,35 @@
+Asset credits and licenses
+==========================
+
+m5x7.ttf
+--------
+m5x7 by Daniel Linssen
+https://managore.itch.io/m5x7
+License: CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+Attribution is appreciated but not required.
+
+heart_full.png, heart_empty.png
+------------------------------
+Based on the "Heart Full/Empty" pack by Lil Cthulhu
+https://lil-cthulhu.itch.io/heart-fullempty
+Free for personal and commercial use, and free to modify.
+Credit is appreciated but not required.
+The asset files may not be sold or redistributed as standalone files.
+
+Fruit sprites (3 sprites from the pack)
+---------------------------------------
+"Froots And Veggies - Culinary Pixels" by zrghr
+https://zrghr.itch.io/froots-and-veggies-culinary-pixels
+License: Creative Commons Attribution (CC BY). Commercial use and remixing are
+allowed; credit to zrghr is required. The asset page does not state a license
+version.
+https://creativecommons.org/licenses/by/4.0/
+
+Player character sprites
+------------------------
+"Pixel Adventure 1" by Pixel Frog
+https://pixelfrog-assets.itch.io/pixel-adventure-1
+License: CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+Attribution is not required; credited here voluntarily.
